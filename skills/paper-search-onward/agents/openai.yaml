@@ -1,0 +1,6 @@
+interface:
+  display_name: "毕设选题与论文调研"
+  short_description: "评估毕设选题，检索与核验引文，查复现资源和 Zotero，配置科研工具"
+  default_prompt: "用 $paper-search-onward 调研一个适合我现有设备的毕设方向，核对最接近的论文、可用数据和代码，给出最小验证实验。"
+policy:
+  allow_implicit_invocation: true

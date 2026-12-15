@@ -41,7 +41,7 @@ Onward Skills 包含自建内容和经调整的第三方技能。Onward 新增�
 
 ## Onward 自建内容
 
-`onward`、`init-onward`、`tidy-onward`、`multi-session-discuss-onward`、`multi-session-dispatch-onward`、`multi-session-run-plan-onward`、`find-resources-onward`、`skills-refine-onward`、`release-onward` 和 `product-brand-kit-onward` 是本项目原创技能，不对应一份被改写的第三方技能原文。项目约定、套件组合、中文说明、网页及上述新增修改采用 Onward 的 MIT 许可。网页将这十项单独列入“原创技能”，直接展示完整指令，使用场景单独展示，不与第三方技能比较差异。
+`onward`、`init-onward`、`tidy-onward`、`multi-session-discuss-onward`、`multi-session-dispatch-onward`、`multi-session-run-plan-onward`、`find-resources-onward`、`skills-refine-onward`、`release-onward`、`product-brand-kit-onward` 和 `paper-search-onward` 是本项目原创技能，不对应一份被改写的第三方技能原文。项目约定、套件组合、中文说明、网页及上述新增修改采用 Onward 的 MIT 许可。网页将这十一项单独列入“原创技能”，直接展示完整指令，使用场景单独展示，不与第三方技能比较差异。
 
 资源发现与技能精炼来源于用户与 AI 的独立设计，迁入时只调整名称与自引用，保留既有方法和三个参考文件。`skills-refine-onward` 仅按名称定位用户安装的 `writing-for-agents` 与 `skill-creator`，不分发这两个外部技能的正文；资源地图中的链接也不代表复制所链接网站的内容。
 
@@ -50,3 +50,5 @@ Onward Skills 包含自建内容和经调整的第三方技能。Onward 新增�
 `product-brand-kit-onward` 源自用户与 AI 在实际项目中设计的品牌视觉工作流。迁入时保留主流程与物料编号，并用虚构例子替换项目内案例。方向板与视觉样张的方法参考了 Anthropic 的 [canvas-design](https://github.com/anthropics/skills/blob/main/skills/canvas-design/SKILL.md) 和 [brand-guidelines](https://github.com/anthropics/skills/blob/main/skills/brand-guidelines/SKILL.md)，两份技能均作为外部资料链接。
 
 完整中文原文、使用场景和逐段差异见 [技能说明页](https://abyssferry.github.io/onward-skills/)。所有来源声明均独立于技能指令正文；第三方作者不因此被表示为本项目的维护者或背书方。
+
+`paper-search-onward` 源自用户与 AI 共同设计的论文检索工作流。保留公开检索、RIS 和 Zotero 只读脚本，将主指令译为英文并移除项目专属路径。
